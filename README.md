@@ -6,13 +6,40 @@ I'm a Computer Science Engineering graduate passionate about software developmen
 
 Currently strengthening my skills in Java, JavaScript, TypeScript, Angular and Spring Boot through hands-on coding and project development.
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-- **Languages:** Java, JavaScript, TypeScript, Python, C
-- **Frontend:** HTML, CSS, Angular
-- **Backend:** Spring Boot, Flask, REST APIs
-- **Database:** PostgreSQL, MySQL, SQLite
-- **Tools:** Git, GitHub, VS Code
+### Programming Languages
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+
+### Frontend Development
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+### Backend Development
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### Database
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## 📅 My 4-Month Software Development Journey
 
@@ -50,15 +77,6 @@ From September 2026 to December 2026, I focused on strengthening my software dev
 This four-month learning journey helped me strengthen my programming fundamentals, understand frontend and backend development concepts, and gain practical experience through coding assignments and projects.
 
 I'm continuously learning, building and improving as an aspiring Software Developer.
-
-### 📚 What I'm Learning
-
-- Angular architecture and modules
-- Dependency Injection and Routing
-- RxJS and Observables
-- Reactive Forms and Unit Testing
-- Java OOP and Multithreading
-- Spring Boot REST APIs
 
 ### 🚀 Projects
 
